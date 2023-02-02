@@ -1,1 +1,1 @@
-- [ ] 去色
+- [ ] 去色 https://layui.gitee.io/v2/docs/element/form.html#switch
