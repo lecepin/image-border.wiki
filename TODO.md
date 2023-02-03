@@ -1,1 +1,2 @@
 - [ ] 去色 https://layui.gitee.io/v2/docs/element/form.html#switch
+- [ ] 存储配置
